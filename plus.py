@@ -807,10 +807,10 @@ SIM_RAMS = [
     {"name": "DDR5 16G (8Gx2) 6000", "type": "DDR5", "capacity": 16, "sticks": 2, "price": 1130, "series": "规格参考价"},
     {"name": "DDR5 32G (16Gx2) 6000", "type": "DDR5", "capacity": 32, "sticks": 2, "price": 2950, "series": "规格参考价"},
     {"name": "七彩虹 战斧 DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 560, "brand": "七彩虹", "series": "战斧"},
-    {"name": "光威 天策 DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 590, "brand": "光威", "series": "天策"},
+    {"name": "光威 天策 DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 699, "brand": "光威", "series": "天策"},
     {"name": "佰维 锐影战神 HW100 DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 599, "brand": "佰维", "series": "锐影战神 HW100"},
-    {"name": "金百达 银爵 DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 600, "brand": "金百达", "series": "银爵 C16"},
-    {"name": "金士顿 FURY Beast DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 680, "brand": "金士顿", "series": "FURY Beast"},
+    {"name": "金百达 银爵 DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 669, "brand": "金百达", "series": "银爵 C16"},
+    {"name": "金士顿 FURY Beast DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 1599, "brand": "金士顿", "series": "FURY Beast"},
     {"name": "威刚 XPG 龙耀 D35G DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 690, "brand": "威刚", "series": "XPG 龙耀 D35G"},
     {"name": "美商海盗船 复仇者 LPX DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 700, "brand": "海盗船", "series": "复仇者 LPX"},
     {"name": "十铨 火神Z DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 699, "brand": "十铨", "series": "火神Z"},
@@ -818,7 +818,7 @@ SIM_RAMS = [
     {"name": "铭瑄 白猎鹰 DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 439, "brand": "铭瑄", "series": "白猎鹰"},
     {"name": "金百达 黑爵 DDR4 3600 16G×2 (32G)", "type": "DDR4", "capacity": 32, "sticks": 2, "price": 1090, "brand": "金百达", "series": "黑爵"},
     {"name": "金百达 银爵 DDR4 3600 16G×2 (32G)", "type": "DDR4", "capacity": 32, "sticks": 2, "price": 1250, "brand": "金百达", "series": "银爵 C18"},
-    {"name": "金士顿 FURY Beast DDR4 3600 16G×2 (32G)", "type": "DDR4", "capacity": 32, "sticks": 2, "price": 1280, "brand": "金士顿", "series": "FURY Beast"},
+    {"name": "金士顿 FURY Beast DDR4 3600 16G×2 (32G)", "type": "DDR4", "capacity": 32, "sticks": 2, "price": 2499, "brand": "金士顿", "series": "FURY Beast"},
     {"name": "芝奇 Ripjaws V DDR4 3600 16G×2 (32G)", "type": "DDR4", "capacity": 32, "sticks": 2, "price": 1320, "brand": "芝奇", "series": "Ripjaws V"},
     {"name": "美商海盗船 复仇者 LPX DDR4 3600 16G×2 (32G)", "type": "DDR4", "capacity": 32, "sticks": 2, "price": 1340, "brand": "海盗船", "series": "复仇者 LPX"},
     {"name": "光威 天策 DDR4 3200 32G×2 (64G)", "type": "DDR4", "capacity": 64, "sticks": 2, "price": 2400, "brand": "光威", "series": "天策"},
@@ -982,7 +982,7 @@ SIM_GPU_SKUS = [
     {"name": '微星 RTX 4090 万图师 24G', "chip": 'RTX 4090 24G', "brand": '微星', "series": '万图师 VENTUS', "tdp": 450, "length": 336, "price": 19000, "tags": ['2K高刷游戏', 'AI入门/本地模型', '视频剪辑/生产力']},
     {"name": '微星 RTX 4090 魔龙 24G', "chip": 'RTX 4090 24G', "brand": '微星', "series": '魔龙 GAMING X TRIO', "tdp": 465, "length": 360, "price": 20600, "tags": ['2K高刷游戏', 'AI入门/本地模型', '视频剪辑/生产力']},
     {"name": '华硕 RTX 4090 ROG 猛禽 24G', "chip": 'RTX 4090 24G', "brand": '华硕', "series": 'ROG STRIX 猛禽', "tdp": 470, "length": 360, "price": 21800, "tags": ['2K高刷游戏', 'AI入门/本地模型', '视频剪辑/生产力']},
-    {"name": '华硕 RTX 5060 雪豹 8G', "chip": 'RTX 5060 8G', "brand": '华硕', "series": 'DUAL 雪豹', "tdp": 145, "length": 220, "price": 3550, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
+    {"name": '华硕 RTX 5060 雪豹 8G', "chip": 'RTX 5060 8G', "brand": '华硕', "series": 'DUAL 雪豹', "tdp": 145, "length": 220, "price": 4699, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
     {"name": '影驰 RTX 5060 金属大师 8G', "chip": 'RTX 5060 8G', "brand": '影驰', "series": '金属大师 METAL TOP', "tdp": 145, "length": 225, "price": 3550, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
     {"name": '微星 RTX 5060 万图师 8G', "chip": 'RTX 5060 8G', "brand": '微星', "series": '万图师 VENTUS', "tdp": 145, "length": 230, "price": 3400, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
     {"name": '微星 RTX 5060 魔龙 8G', "chip": 'RTX 5060 8G', "brand": '微星', "series": '魔龙 GAMING X TRIO', "tdp": 160, "length": 255, "price": 3900, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
@@ -992,7 +992,7 @@ SIM_GPU_SKUS = [
     {"name": '索泰 RTX 5060 X-GAMING 8G', "chip": 'RTX 5060 8G', "brand": '索泰', "series": 'X-GAMING', "tdp": 145, "length": 230, "price": 3550, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
     {"name": '华硕 RTX 5060 Ti 雪豹 8G', "chip": 'RTX 5060 Ti 8G', "brand": '华硕', "series": 'DUAL 雪豹', "tdp": 180, "length": 230, "price": 4650, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
     {"name": '影驰 RTX 5060 Ti 金属大师 8G', "chip": 'RTX 5060 Ti 8G', "brand": '影驰', "series": '金属大师 METAL TOP', "tdp": 180, "length": 235, "price": 4650, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
-    {"name": '微星 RTX 5060 Ti 万图师 8G', "chip": 'RTX 5060 Ti 8G', "brand": '微星', "series": '万图师 VENTUS', "tdp": 180, "length": 240, "price": 4400, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
+    {"name": '微星 RTX 5060 Ti 万图师 8G', "chip": 'RTX 5060 Ti 8G', "brand": '微星', "series": '万图师 VENTUS', "tdp": 180, "length": 240, "price": 4699, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
     {"name": '微星 RTX 5060 Ti 魔龙 8G', "chip": 'RTX 5060 Ti 8G', "brand": '微星', "series": '魔龙 GAMING X TRIO', "tdp": 195, "length": 265, "price": 5300, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
     {"name": '华硕 RTX 5060 Ti ROG 猛禽 8G', "chip": 'RTX 5060 Ti 8G', "brand": '华硕', "series": 'ROG STRIX 猛禽', "tdp": 200, "length": 270, "price": 5900, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
     {"name": '七彩虹 RTX 5060 Ti iGame Ultra 8G', "chip": 'RTX 5060 Ti 8G', "brand": '七彩虹', "series": 'iGame Ultra', "tdp": 190, "length": 255, "price": 4900, "tags": ['主流3A游戏', '2K高刷游戏', '视频剪辑/生产力']},
@@ -1311,6 +1311,89 @@ SIM_CASES = [
     {"name": "分形工艺 Terra ITX 机箱", "forms": ["ITX"], "max_gpu": 322, "max_cooler": 77, "max_radiator": 240, "price": 1099},
 ]
 
+
+
+# ------------------------------ 本轮核价新增的真实在售型号（证据见 PRICE_AUDIT.md） ------------------------------
+SIM_EXTRA_RAMS = [
+    {"name": "宏碁掠夺者 HT100 DDR4 3200 8G×2 (16G)", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 759, "brand": "宏碁", "series": "掠夺者 HT100"},
+    {"name": "阿斯加特 海姆达尔 DDR5 6000 8G×2 (16G)", "type": "DDR5", "capacity": 16, "sticks": 2, "price": 1739, "brand": "阿斯加特", "series": "海姆达尔"},
+    {"name": "七彩虹 战斧 DDR4 3200 16G×2 (32G)", "type": "DDR4", "capacity": 32, "sticks": 2, "price": 1199, "brand": "七彩虹", "series": "战斧"},
+    {"name": "金百达 银爵 DDR5 6000 8G×2 (16G)", "type": "DDR5", "capacity": 16, "sticks": 2, "price": 1959, "brand": "金百达", "series": "银爵 C36"},
+    {"name": "光威 天策 DDR4 3200 16G×2 (32G)", "type": "DDR4", "capacity": 32, "sticks": 2, "price": 1279, "brand": "光威", "series": "天策"},
+    {"name": "金百达 黑爵 DDR4 3200 8G×2 (16G) Intel专用", "type": "DDR4", "capacity": 16, "sticks": 2, "price": 877, "brand": "金百达", "series": "黑爵"},
+    {"name": "金百达 银爵 DDR4 3200 16G×2 (32G) 三星颗粒", "type": "DDR4", "capacity": 32, "sticks": 2, "price": 1379, "brand": "金百达", "series": "银爵 C16"},
+]
+
+SIM_EXTRA_GPUS = [
+    {"name": "影驰 RTX 5070 名人堂 HOF OC LAB Deluxe-X 12G", "chip": "RTX 5070 12G", "brand": "影驰", "series": "名人堂 HOF", "tdp": 250, "length": 349, "price": 9499, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "万丽 RTX 5070 12G", "chip": "RTX 5070 12G", "brand": "万丽", "series": "标准版", "tdp": 250, "length": 300, "price": 5199, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "微星 RTX 5070 SHADOW 3X OC 12G", "chip": "RTX 5070 12G", "brand": "微星", "series": "SHADOW 3X OC", "tdp": 250, "length": 305, "price": 5499, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "万丽 RTX 5080 雪狐 OC 16G", "chip": "RTX 5080 16G", "brand": "万丽", "series": "雪狐 OC", "tdp": 360, "length": 330, "price": 9399, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "盈通 RX 9070XT 樱瞳花嫁 OC 16G", "chip": "RX 9070XT 16G", "brand": "盈通", "series": "樱瞳花嫁 OC", "tdp": 304, "length": 330, "price": 7399, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "华硕 PRIME RX 9070XT O16G", "chip": "RX 9070XT 16G", "brand": "华硕", "series": "PRIME", "tdp": 304, "length": 320, "price": 8199, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "技嘉 AORUS RTX 5070 INFINITY 12G 40周年限定", "chip": "RTX 5070 12G", "brand": "技嘉", "series": "AORUS INFINITY 40周年", "tdp": 250, "length": 309, "price": 10299, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "电竞叛客 RTX 5070 秋序限定版 12G", "chip": "RTX 5070 12G", "brand": "电竞叛客", "series": "秋序限定版", "tdp": 250, "length": 352, "price": 8699, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "华硕 RTX 5070 O12G T1联名版", "chip": "RTX 5070 12G", "brand": "华硕", "series": "T1联名版", "tdp": 250, "length": 320, "price": 8619, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "索泰 RTX 3050-6G 毁灭者 OC HC", "chip": "RTX 3050 6G", "brand": "索泰", "series": "毁灭者 OC", "tdp": 70, "length": 220, "price": 2099, "tags": ["办公/家用", "网游/竞技"]},
+    {"name": "索泰 RTX 5080 16GB 天启", "chip": "RTX 5080 16G", "brand": "索泰", "series": "天启", "tdp": 360, "length": 361, "price": 22699, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "耕升 RTX 5060 追风X3 OC 8G", "chip": "RTX 5060 8G", "brand": "耕升", "series": "追风X3 OC", "tdp": 145, "length": 314, "price": 3599, "tags": ["主流3A游戏", "2K高刷游戏", "视频剪辑/生产力"]},
+    {"name": "技嘉 RTX 5060 猎鹰MAX OC 8G", "chip": "RTX 5060 8G", "brand": "技嘉", "series": "猎鹰MAX OC", "tdp": 145, "length": 281, "price": 3849, "tags": ["主流3A游戏", "2K高刷游戏", "视频剪辑/生产力"]},
+    {"name": "影驰 RTX 5060 Ti 金属大师 黑金版 OC 8G", "chip": "RTX 5060 Ti 8G", "brand": "影驰", "series": "金属大师 黑金版 OC", "tdp": 180, "length": 317, "price": 4399, "tags": ["主流3A游戏", "2K高刷游戏", "视频剪辑/生产力"]},
+    {"name": "七彩虹 iGame RTX 5060 Ti Ultra OC 8GB", "chip": "RTX 5060 Ti 8G", "brand": "七彩虹", "series": "iGame Ultra OC", "tdp": 180, "length": 305, "price": 4799, "tags": ["主流3A游戏", "2K高刷游戏", "视频剪辑/生产力"]},
+    {"name": "华硕 PRIME RTX 5060 Ti O8G 大师", "chip": "RTX 5060 Ti 8G", "brand": "华硕", "series": "PRIME 大师", "tdp": 180, "length": 227, "price": 6449, "tags": ["主流3A游戏", "2K高刷游戏", "视频剪辑/生产力"]},
+    {"name": "影驰 RTX 5060 Ti 圣刃 16G", "chip": "RTX 5060 Ti 16G", "brand": "影驰", "series": "圣刃", "tdp": 180, "length": 316, "price": 7499, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+    {"name": "影驰 RTX 5060 8G", "chip": "RTX 5060 8G", "brand": "影驰", "series": "标准版", "tdp": 145, "length": 316, "price": 5199, "tags": ["主流3A游戏", "2K高刷游戏", "视频剪辑/生产力"]},
+    {"name": "梅捷 RX 7600 焱龙 8G", "chip": "RX 7600 8G", "brand": "梅捷", "series": "焱龙", "tdp": 165, "length": 225, "price": 2199, "tags": ["办公/家用", "网游/竞技"]},
+    {"name": "索泰 RTX 5060 Ti 16G", "chip": "RTX 5060 Ti 16G", "brand": "索泰", "series": "标准版", "tdp": 180, "length": 300, "price": 6499, "tags": ["2K高刷游戏", "AI入门/本地模型", "视频剪辑/生产力"]},
+]
+
+SIM_EXTRA_COOLERS = [
+    {"name": "利民 AE240 240 水冷", "type": "liquid", "max_tdp": 220, "height": 0, "radiator": 240, "price": 229},
+    {"name": "利民 AE360 WHITE 360 水冷", "type": "liquid", "max_tdp": 290, "height": 0, "radiator": 360, "price": 289},
+    {"name": "利民 FI360 360 水冷", "type": "liquid", "max_tdp": 300, "height": 0, "radiator": 360, "price": 319},
+    {"name": "利民 FE240 240 水冷", "type": "liquid", "max_tdp": 240, "height": 0, "radiator": 240, "price": 349},
+    {"name": "利民 FE360 360 水冷", "type": "liquid", "max_tdp": 320, "height": 0, "radiator": 360, "price": 389},
+    {"name": "利民 FM EX 360 水冷", "type": "liquid", "max_tdp": 320, "height": 0, "radiator": 360, "price": 407},
+    {"name": "利民 FE240 WHITE 240 水冷", "type": "liquid", "max_tdp": 240, "height": 0, "radiator": 240, "price": 359},
+    {"name": "利民 DV360 ARGB BLACK 360 水冷", "type": "liquid", "max_tdp": 340, "height": 0, "radiator": 360, "price": 529},
+    {"name": "瓦尔基里 A360 360 水冷", "type": "liquid", "max_tdp": 300, "height": 0, "radiator": 360, "price": 339},
+    {"name": "瓦尔基里 A360W 360 水冷", "type": "liquid", "max_tdp": 300, "height": 0, "radiator": 360, "price": 359},
+    {"name": "瓦尔基里 B360 360 水冷", "type": "liquid", "max_tdp": 310, "height": 0, "radiator": 360, "price": 459},
+    {"name": "TCOMAS SJ-A080 360 水冷", "type": "liquid", "max_tdp": 320, "height": 0, "radiator": 360, "price": 398},
+    {"name": "TCOMAS LG600 360 水冷", "type": "liquid", "max_tdp": 330, "height": 0, "radiator": 360, "price": 688},
+    {"name": "酷冷至尊 G360 360 水冷", "type": "liquid", "max_tdp": 330, "height": 0, "radiator": 360, "price": 489},
+    {"name": "雷利酷 DP-01 360 水冷", "type": "liquid", "max_tdp": 300, "height": 0, "radiator": 360, "price": 339},
+    {"name": "乔思伯 TF3-360SC 360 水冷", "type": "liquid", "max_tdp": 350, "height": 0, "radiator": 360, "price": 1159},
+    {"name": "abee A360 360 水冷", "type": "liquid", "max_tdp": 330, "height": 0, "radiator": 360, "price": 1049},
+    {"name": "利民 PA120 SE 155mm 风冷", "type": "air", "max_tdp": 245, "height": 155, "radiator": 0, "price": 169},
+    {"name": "微星 MPG COREFROZR AP15 风冷", "type": "air", "max_tdp": 230, "height": 130, "radiator": 0, "price": 549},
+    {"name": "利民 幻灵 PS120 VISION EVO 风冷", "type": "air", "max_tdp": 280, "height": 160, "radiator": 0, "price": 459},
+    {"name": "超频3 RZ820 5寸屏 风冷", "type": "air", "max_tdp": 320, "height": 169, "radiator": 0, "price": 999},
+    {"name": "超频3 RZ820 无光版 风冷", "type": "air", "max_tdp": 320, "height": 165, "radiator": 0, "price": 749},
+    {"name": "猫头鹰 NH-D15 G2 HBC 风冷", "type": "air", "max_tdp": 300, "height": 168, "radiator": 0, "price": 1199},
+    {"name": "子意 大双塔8铜管 风冷", "type": "air", "max_tdp": 220, "height": 153, "radiator": 0, "price": 189},
+    {"name": "冰曼 SNOWMAN MT880-V4D 风冷", "type": "air", "max_tdp": 220, "height": 154, "radiator": 0, "price": 199},
+    {"name": "乔思伯 CR-3000E 风冷", "type": "air", "max_tdp": 210, "height": 155, "radiator": 0, "price": 129},
+    {"name": "利民 PA120 SE WHITE ARGB 风冷", "type": "air", "max_tdp": 245, "height": 155, "radiator": 0, "price": 170},
+    {"name": "利民 PA120 数显版 风冷", "type": "air", "max_tdp": 250, "height": 162, "radiator": 0, "price": 229},
+    {"name": "COOLLEO P60T V3 Ultra WH 风冷", "type": "air", "max_tdp": 260, "height": 157, "radiator": 0, "price": 299},
+    {"name": "超频3 臻 RZ620 WH 风冷", "type": "air", "max_tdp": 260, "height": 158, "radiator": 0, "price": 319},
+    {"name": "乔思伯 CR1000 EVO 风冷", "type": "air", "max_tdp": 180, "height": 154, "radiator": 0, "price": 125},
+    {"name": "利民 AXP90-X47 下压风冷", "type": "air", "max_tdp": 130, "height": 47, "radiator": 0, "price": 159},
+]
+
+SIM_EXTRA_CASES = [
+    {"name": "联力 包豪斯 O11D EVO 黑色 机箱", "forms": ["ATX", "MATX", "ITX"], "max_gpu": 440, "max_cooler": 167, "max_radiator": 420, "price": 949},
+    {"name": "联力 包豪斯 O11D EVO 白色 机箱", "forms": ["ATX", "MATX", "ITX"], "max_gpu": 440, "max_cooler": 167, "max_radiator": 420, "price": 1049},
+    {"name": "联力 包豪斯 O11D EVO RGB 机箱", "forms": ["ATX", "MATX", "ITX"], "max_gpu": 440, "max_cooler": 167, "max_radiator": 420, "price": 999},
+    {"name": "联力 包豪斯 O11 机箱", "forms": ["ATX", "MATX", "ITX"], "max_gpu": 420, "max_cooler": 167, "max_radiator": 360, "price": 799},
+    {"name": "联力 包豪斯 EVO 全视版 机箱", "forms": ["ATX", "MATX", "ITX"], "max_gpu": 440, "max_cooler": 167, "max_radiator": 420, "price": 1249},
+]
+
+SIM_RAMS += SIM_EXTRA_RAMS
+SIM_GPUS += SIM_EXTRA_GPUS
+SIM_COOLERS += SIM_EXTRA_COOLERS
+SIM_CASES += SIM_EXTRA_CASES
 
 # ------------------------------ 本地价格表（prices.json，可自行改价） ------------------------------
 
@@ -1690,14 +1773,41 @@ def _pick_ssd(budget):
     return min(candidates, key=lambda s: s["price"]) if candidates else None
 
 
-def generate_budget_build(budget, usage):
+# ------------------------------ 显卡偏好（按芯片阵营，不按板卡品牌） ------------------------------
+
+GPU_PREFERENCE_CHOICES = ["不限（均衡）", "优先N卡", "优先A卡", "优先I卡", "优先核显"]
+
+
+def gpu_vendor(gpu):
+    """按显卡芯片判定阵营：RTX/GTX -> NVIDIA，RX -> AMD，Arc -> Intel。
+    依据 chip 字段（具体在售 SKU）或 name 字段（芯片公版参考行），与 brand 无关。
+    """
+    name = gpu.get("chip") or gpu.get("name") or ""
+    n = name.upper()
+    if gpu.get("price", 0) == 0 or "核显" in name:
+        return "核显"
+    if "RTX" in n or "GTX" in n:
+        return "NVIDIA"
+    if "RX " in n or n.startswith("RX") or "RADEON" in n:
+        return "AMD"
+    if "ARC" in n:
+        return "Intel"
+    return "未知"
+
+
+def preference_vendor(pref):
+    return {"优先N卡": "NVIDIA", "优先A卡": "AMD", "优先I卡": "Intel"}.get(pref)
+
+
+def generate_budget_build(budget, usage, gpu_pref="不限（均衡）"):
     budget = max(1500, float(budget))
     valid_usages = ["办公/家用", "网游/竞技", "主流3A游戏", "2K高刷游戏", "视频剪辑/生产力", "AI入门/本地模型"]
     if usage not in valid_usages:
         return "未知用途：%s\n可选用途：%s" % (usage, "、".join(valid_usages))
+    if gpu_pref not in GPU_PREFERENCE_CHOICES:
+        return "未知显卡偏好：%s\n可选偏好：%s" % (gpu_pref, "、".join(GPU_PREFERENCE_CHOICES))
 
     # 分级兼容：能胜任更高用途的配件，也可以用于要求更低的用途。
-    # 例如 2K 显卡当然可以玩“主流3A游戏”和“网游/竞技”。
     if usage == "网游/竞技":
         matching_usage = {"网游/竞技", "主流3A游戏", "2K高刷游戏"}
     elif usage == "主流3A游戏":
@@ -1705,102 +1815,153 @@ def generate_budget_build(budget, usage):
     else:
         matching_usage = {usage}
 
-    best = None
-    nearest = None  # 超预算但最接近的可行方案，用于给出“最低需要多少钱”的提示
-    for bundle in BUDGET_BUNDLES:
-        cpu = find_by_name(SIM_CPUS, bundle["cpu"])
-        board = find_by_name(SIM_BOARDS, bundle["board"])
-        if not cpu or not board:
-            continue
-        if cpu["socket"] != board["socket"]:
-            continue
-        if usage != "办公/家用" and not (set(bundle["tags"]) & matching_usage):
-            continue
-        bundle_price = cpu["price"] + board["price"]
-        if bundle_price > budget * 0.72:
-            continue
+    target_vendor = preference_vendor(gpu_pref)
 
-        ram_type = board["ram"][0]
-        if usage == "办公/家用":
-            desired_ram = 16
-        elif usage == "AI入门/本地模型" and budget >= 15000:
-            desired_ram = 64
-        elif usage in ("视频剪辑/生产力", "AI入门/本地模型") or budget >= 8000:
-            desired_ram = 32
-        else:
-            desired_ram = 16
-        ram = _pick_ram(ram_type, desired_ram)
-        if not ram:
-            continue
-        ssd = _pick_ssd(budget)
-        if not ssd:
-            continue
-
-        for gpu in SIM_GPUS:
-            # 配置单只出"具体在售非公版型号"；芯片公版参考价、以及 prices.json 里手动补的旧价型号不参与出单。
-            if gpu.get("custom") or (gpu.get("price", 0) > 0 and not gpu.get("chip")):
+    def _solve(pref, try_budget=None):
+        """给定偏好求解。默认「不限（均衡）」走原本完全相同的逻辑。"""
+        target = preference_vendor(pref)
+        cur_budget = budget if try_budget is None else try_budget
+        best = None
+        nearest = None  # 超预算但最接近的可行方案
+        for bundle in BUDGET_BUNDLES:
+            cpu = find_by_name(SIM_CPUS, bundle["cpu"])
+            board = find_by_name(SIM_BOARDS, bundle["board"])
+            if not cpu or not board:
                 continue
+            if cpu["socket"] != board["socket"]:
+                continue
+            if usage != "办公/家用" and pref != "优先核显" and not (set(bundle["tags"]) & matching_usage):
+                continue
+            # 优先核显：只选带核显的 CPU，绝不配独显。
+            if pref == "优先核显" and not cpu.get("igpu"):
+                continue
+            bundle_price = cpu["price"] + board["price"]
+            if bundle_price > cur_budget * 0.72:
+                continue
+
+            ram_type = board["ram"][0]
             if usage == "办公/家用":
-                if gpu["price"] != 0 or not cpu.get("igpu"):
-                    continue
+                desired_ram = 16
+            elif usage == "AI入门/本地模型" and cur_budget >= 15000:
+                desired_ram = 64
+            elif usage in ("视频剪辑/生产力", "AI入门/本地模型") or cur_budget >= 8000:
+                desired_ram = 32
             else:
-                if gpu["price"] == 0 or not (set(gpu.get("tags", [])) & matching_usage):
-                    continue
-
-            total_tdp, need_psu = recommend_power(cpu["tdp"], gpu["tdp"])
-            psu_choices = [p for p in SIM_PSUS if p["watt"] >= need_psu]
-            if not psu_choices:
+                desired_ram = 16
+            ram = _pick_ram(ram_type, desired_ram)
+            if not ram:
                 continue
-            psu = min(psu_choices, key=lambda p: p["price"])
+            ssd = _pick_ssd(cur_budget)
+            if not ssd:
+                continue
 
-            for case in SIM_CASES:
-                if board["form"] not in case["forms"]:
+            for gpu in SIM_GPUS:
+                # 配置单只出"具体在售非公版型号"；芯片公版参考价、以及 prices.json 里手动补的旧价型号不参与出单。
+                if gpu.get("custom") or (gpu.get("price", 0) > 0 and not gpu.get("chip")):
                     continue
-                if gpu["length"] > case["max_gpu"]:
-                    continue
-                cooler_choices = []
-                for cooler in SIM_COOLERS:
-                    # 预算方案给散热器留约 15% 余量，避免高端 CPU 刚好卡在低端风冷上限。
-                    if cooler["max_tdp"] < cpu["tdp"] * 1.15:
+                if pref == "优先核显":
+                    # 强制核显，不受用途对独显的要求影响，显卡价按 0 计。
+                    if gpu["price"] != 0:
                         continue
-                    radiator = int(cooler.get("radiator") or 0)
-                    if radiator > 0:
-                        if radiator > int(case.get("max_radiator") or 0):
+                elif target:
+                    # N/A/I 指独立显卡阵营，必须按芯片归类。
+                    if gpu["price"] == 0 or gpu_vendor(gpu) != target:
+                        continue
+                    if usage == "办公/家用":
+                        if not cpu.get("igpu"):
                             continue
-                    elif cooler["height"] > case["max_cooler"]:
+                    elif not (set(gpu.get("tags", [])) & matching_usage):
                         continue
-                    cooler_choices.append(cooler)
-                if not cooler_choices:
-                    continue
-                cooler = min(cooler_choices, key=lambda c: c["price"])
-                total = bundle_price + ram["price"] + ssd["price"] + gpu["price"] + psu["price"] + cooler["price"] + case["price"]
-                parts = {
-                    "score": 0, "budget": budget, "usage": usage,
-                    "cpu": cpu, "board": board, "ram": ram, "ssd": ssd, "gpu": gpu,
-                    "psu": psu, "psu_watt": psu["watt"], "psu_price": psu["price"],
-                    "cooler": cooler, "case": case,
-                    "case_price": case["price"], "cooler_price": cooler["price"],
-                    "total": total, "total_tdp": total_tdp, "recommended_psu": need_psu,
-                }
-                if total > budget:
-                    if nearest is None or total < nearest["total"]:
-                        nearest = parts
-                    continue
-
-                if usage == "办公/家用":
-                    score = -total  # 办公优先省钱
+                elif usage == "办公/家用":
+                    if gpu["price"] != 0 or not cpu.get("igpu"):
+                        continue
                 else:
-                    gaming = usage in ("网游/竞技", "主流3A游戏", "2K高刷游戏")
-                    score = gpu["price"] * (1.5 if gaming else 1.0)
-                    # 同时奖励更强的 CPU 套装和更多扩展用料，避免高预算却配入门 CPU/机箱/散热。
-                    score += bundle_price * 0.8 + ram["price"] * 0.1 + (ssd["price"] + psu["price"] + cooler["price"] + case["price"]) * 0.05
-                if best is None or score > best["score"]:
-                    best = dict(parts, score=score)
+                    if gpu["price"] == 0 or not (set(gpu.get("tags", [])) & matching_usage):
+                        continue
+
+                total_tdp, need_psu = recommend_power(cpu["tdp"], gpu["tdp"])
+                psu_choices = [p for p in SIM_PSUS if p["watt"] >= need_psu]
+                if not psu_choices:
+                    continue
+                psu = min(psu_choices, key=lambda p: p["price"])
+
+                for case in SIM_CASES:
+                    if board["form"] not in case["forms"]:
+                        continue
+                    if gpu["length"] > case["max_gpu"]:
+                        continue
+                    cooler_choices = []
+                    for cooler in SIM_COOLERS:
+                        # 预算方案给散热器留约 15% 余量，避免高端 CPU 刚好卡在低端风冷上限。
+                        if cooler["max_tdp"] < cpu["tdp"] * 1.15:
+                            continue
+                        radiator = int(cooler.get("radiator") or 0)
+                        if radiator > 0:
+                            if radiator > int(case.get("max_radiator") or 0):
+                                continue
+                        elif cooler["height"] > case["max_cooler"]:
+                            continue
+                        cooler_choices.append(cooler)
+                    if not cooler_choices:
+                        continue
+                    cooler = min(cooler_choices, key=lambda c: c["price"])
+                    total = bundle_price + ram["price"] + ssd["price"] + gpu["price"] + psu["price"] + cooler["price"] + case["price"]
+                    parts = {
+                        "score": 0, "budget": cur_budget, "usage": usage,
+                        "cpu": cpu, "board": board, "ram": ram, "ssd": ssd, "gpu": gpu,
+                        "psu": psu, "psu_watt": psu["watt"], "psu_price": psu["price"],
+                        "cooler": cooler, "case": case,
+                        "case_price": case["price"], "cooler_price": cooler["price"],
+                        "total": total, "total_tdp": total_tdp, "recommended_psu": need_psu,
+                    }
+                    if total > cur_budget:
+                        if nearest is None or total < nearest["total"]:
+                            nearest = parts
+                        continue
+
+                    if usage == "办公/家用":
+                        score = -total  # 办公优先省钱
+                    else:
+                        gaming = usage in ("网游/竞技", "主流3A游戏", "2K高刷游戏")
+                        score = gpu["price"] * (1.5 if gaming else 1.0)
+                        score += bundle_price * 0.8 + ram["price"] * 0.1 + (ssd["price"] + psu["price"] + cooler["price"] + case["price"]) * 0.05
+                    if best is None or score > best["score"]:
+                        best = dict(parts, score=score)
+        return best, nearest
+
+    best, nearest = _solve(gpu_pref)
+    fallback_note = None
+    if gpu_pref != "不限（均衡）" and best is None:
+        if gpu_pref == "优先核显":
+            # 不能偷偷配独显：保留 nearest（仍是核显方案），由报告说明原因与最低预算。
+            pass
+        else:
+            alt_best, alt_nearest = _solve("不限（均衡）")
+            if alt_best is not None:
+                best, nearest = alt_best, alt_nearest
+                fallback_note = "未找到符合偏好的方案，已回退到：不限（均衡）"
+
+    if best is None and nearest is None:
+        if gpu_pref == "优先核显":
+            hint = None
+            probe = max(1500, int(budget))
+            while probe <= 60000:
+                if _solve("优先核显", probe)[0] is not None:
+                    hint = probe
+                    break
+                probe += 1000
+            msg = ("没有生成出符合「优先核显」的方案。\n"
+                   "原因：该用途/预算下没有「带核显 CPU + 核显（无独显）」的可行组合；按语义不能回退到独立显卡。\n")
+            if hint is not None:
+                msg += "最低预算建议：按当前价格表，该用途核显方案约需 ￥%d（当前预算 ￥%.0f）。\n" % (hint, budget)
+            else:
+                msg += "最低预算建议：在 ￥60000 以内仍未找到可行核显方案，请换用「办公/家用」用途或核对价格表。\n"
+            msg += "\n提示：" + PRICE_NOTE
+            return msg
+        return "当前价格表下没有满足该用途的配件组合，请提高预算或换一个用途。\n\n提示：" + PRICE_NOTE
 
     over_budget = best is None
     if best is None:
-        if nearest is None:
-            return "当前价格表下没有满足该用途的配件组合，请提高预算或换一个用途。\n\n提示：" + PRICE_NOTE
         best = nearest
 
     cpu, board, ram, ssd, gpu = best["cpu"], best["board"], best["ram"], best["ssd"], best["gpu"]
@@ -1815,9 +1976,14 @@ def generate_budget_build(budget, usage):
     lines = [
         "================ 预算装机配置单（参考） ================",
         "预算：￥%.0f    用途：%s" % (best["budget"], best["usage"]),
+        "显卡偏好：%s    实际采用显卡芯片阵营：%s" % (gpu_pref, gpu_vendor(gpu)),
         "生成时间：" + datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
         "价格基准：%s（%s 参考价，可在 prices.json 自行改价）" % (PRICE_FILE, PRICE_DATE),
     ]
+    if fallback_note:
+        lines += ["", "【注意】" + fallback_note]
+    if gpu_pref == "优先核显" and over_budget:
+        lines += ["", "【注意】该预算下没有可行的核显方案，按语义不回退到独立显卡；建议把预算提高到 ￥%d 左右或换用「办公/家用」用途。" % best["total"]]
     if over_budget:
         lines += ["", "注意：按当前行情该预算不足，下面是该用途最低的可行方案，建议把预算提高到 ￥%d 左右，或换一个用途。" % best["total"]]
     lines += [
@@ -1832,6 +1998,7 @@ def generate_budget_build(budget, usage):
         f"机箱：{case['name']}（限长 {case['max_gpu']}mm / 限高 {case['max_cooler']}mm / 冷排上限 {case.get('max_radiator', 0)}mm）    参考价：￥{case['price']}",
         "",
         total_line,
+        f"总价核对：CPU {cpu['price']} + 主板 {board['price']} + 内存 {ram['price']} + 硬盘 {ssd['price']} + 显卡 {gpu['price']} + 电源 {psu['price']} + 散热 {cooler['price']} + 机箱 {case['price']} = {best['total']}",
         f"预估整机功耗：约 {best['total_tdp']}W，建议电源 ≥ {best['recommended_psu']}W；本单采用 {best['psu_watt']}W",
         "",
         "兼容性说明：",
@@ -2433,6 +2600,18 @@ class HardwareApp:
         )
         usage_cb.pack(side="left", padx=(4, 12))
 
+        ttk.Label(top, text="显卡偏好：").pack(side="left")
+        pref_var = tk.StringVar(value=GPU_PREFERENCE_CHOICES[0])
+        pref_cb = ttk.Combobox(
+            top,
+            textvariable=pref_var,
+            values=GPU_PREFERENCE_CHOICES,
+            state="readonly",
+            width=14,
+        )
+        pref_cb.pack(side="left", padx=(4, 12))
+        pref_cb.bind("<<ComboboxSelected>>", lambda _e: do_generate())
+
         result_box = scrolledtext.ScrolledText(frame, state="disabled", height=30)
         style_text(result_box)
         result_box.pack(fill="both", expand=True, pady=(10, 0))
@@ -2448,7 +2627,7 @@ class HardwareApp:
                 return
             # 每次生成都重读 prices.json，保证在价格库/文件里改过的价立即生效
             load_price_table()
-            report = generate_budget_build(b, usage_var.get())
+            report = generate_budget_build(b, usage_var.get(), pref_var.get())
             result_box.configure(state="normal")
             result_box.delete("1.0", "end")
             result_box.insert("1.0", report)
